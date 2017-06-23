@@ -18,8 +18,17 @@ The website I'm going to build is an online store app, through which people can 
 
 ## Human Users
 ### 1. Buyer
+#### Goals:
+#### Relations with other users:
+#### Relations with domain objects:
 ### 2. Seller
+#### Goals:
+#### Relations with other users:
+#### Relations with domain objects:
 ### 3. Staff
+#### Goals:
+#### Relations with other users:
+#### Relations with domain objects:
 
 
 
