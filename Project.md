@@ -27,7 +27,7 @@ The website I'm going to build is an online store app, through which people can 
 6. View orders
 7. Review a product
 8. Follow a seller
-9. Communicate with a sale associate
+9. Communicate with a customer service advisor
 #### Relations with other users:
 1. A buyer follows a seller
 2. A buyer sends messages to a sale associate
@@ -40,13 +40,14 @@ The website I'm going to build is an online store app, through which people can 
 1. CRUD products
 2. Fulfill an order
 3. Cancel an order
-4. Communicate with a sale associate
+4. Communicate with a customer service advisor
 5. Send advertisements to followers
 #### Relations with other users:
 1. A seller sends advertisements to a buyer who follows him
-2. A seller sends messages to a sale associate
+2. A seller sends messages to a customer service advisor
 #### Relations with domain objects:
-### 3. Sale Associate
+1. 
+### 3. Customer service advisor
 #### Goals:
 1. 
 #### Relations with other users:
