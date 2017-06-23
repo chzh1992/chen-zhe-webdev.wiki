@@ -6,8 +6,13 @@ The website I'm going to build is an online store app, through which people can 
 
 ## Domain Objects
 ### 1. product
+#### Relations with other domain objects:
+1. A product has many reviews
+2. A product can be included in an order
 ### 2. order
+#### Relations with other domain objects:
 ### 3. review
+#### Relations with other domain objects:
 
 ## Human Users
 ### 1. Buyer
