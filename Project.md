@@ -8,7 +8,7 @@ The website I'm going to build is an online store app, through which people can 
 ### 1. product
 #### Relations with other domain objects:
 1. A product has many reviews
-2. A product can be included in an order
+2. A product is included in many orders
 ### 2. order
 #### Relations with other domain objects:
 1. An order has many products
@@ -28,12 +28,15 @@ The website I'm going to build is an online store app, through which people can 
 7. Communicate with a sale associate
 #### Relations with other users:
 1. A buyer follows a seller
-2. A buyer sends message to a sale associate
+2. A buyer sends messages to a sale associate
 #### Relations with domain objects:
+1. A buyer creates many orders
+2. A buyer writes/updates many reviews
+3. 
 ### 2. Seller
 #### Goals:
 1. CRUD products
-2. Receive an order
+2. Fulfill an order
 3. Cancel an order
 4. Communicate with a sale associate
 5. Send advertisements to followers
