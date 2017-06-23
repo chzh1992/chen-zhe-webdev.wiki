@@ -1,13 +1,13 @@
-# Problem Statement:
+# Problem Statement
 
-# Solution Description:
+# Solution Description
 
-## Domain Objects:
+## Domain Objects
 ### 1. product
 ### 2. order
 ### 3. review
 
-## Human Users:
+## Human Users
 ### 1. Buyer
 ### 2. Seller
 ### 3. Staff
