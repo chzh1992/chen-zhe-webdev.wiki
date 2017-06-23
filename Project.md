@@ -20,12 +20,14 @@ The website I'm going to build is an online store app, through which people can 
 ### 1. Buyer
 #### Goals:
 1. Search for products
-2. Add products to an order
-3. Place an order
-4. Cancel an order
-5. Review a product
-6. Follow a seller
-7. Communicate with a sale associate
+2. View product details
+3. Add products to an order
+4. Place an order
+5. Cancel an order
+6. View orders
+7. Review a product
+8. Follow a seller
+9. Communicate with a sale associate
 #### Relations with other users:
 1. A buyer follows a seller
 2. A buyer sends messages to a sale associate
