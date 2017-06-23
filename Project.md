@@ -36,8 +36,10 @@ The website I'm going to build is an online store app, through which people can 
 2. Receive an order
 3. Cancel an order
 4. Communicate with a sale associate
-5. Send messages to followers
+5. Send advertisements to followers
 #### Relations with other users:
+1. A seller sends advertisements to a buyer who follows him
+2. A seller sends messages to a sale associate
 #### Relations with domain objects:
 ### 3. Sale Associate
 #### Goals:
