@@ -19,6 +19,13 @@ The website I'm going to build is an online store app, through which people can 
 ## Human Users
 ### 1. Buyer
 #### Goals:
+1. Search for products
+2. Add products to an order
+3. Place an order
+4. Cancel an order
+5. Review a product
+6. Follow a seller
+7. Communicates with staff
 #### Relations with other users:
 #### Relations with domain objects:
 ### 2. Seller
