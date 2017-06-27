@@ -1,23 +1,24 @@
 # Problem Statement
 
-The website I'm going to build is an online store app, through which people can sell and buy all kinds of products electronically.
+The website I'm going to build is an online book social network, through which people can share reviews on books, and information on events related to books.
 
 # Solution Description
 
 ## Domain Objects
-### 1. product
+### 1. Book
+A book has a title, an author, an ISBN, a publisher, 
 * #### Relations with other domain objects:
-1. A product has many reviews
+1. A book has many reviews
 2. A product is included in many orders
-### 2. order
+### 2. Review
 #### Relations with other domain objects:
 1. An order has many products
-### 3. review
+### 3. Book list
 #### Relations with other domain objects:
 1. A review is linked to a product
 
 ## Human Users
-### 1. Buyer
+### 1. Reader
 #### Goals:
 1. Search for products
 2. View product details
@@ -35,7 +36,7 @@ The website I'm going to build is an online store app, through which people can 
 1. A buyer creates many orders
 2. A buyer writes/updates many reviews
 3. 
-### 2. Seller
+### 2. Author
 #### Goals:
 1. CRUD products
 2. Fulfill an order
@@ -47,7 +48,7 @@ The website I'm going to build is an online store app, through which people can 
 2. A seller sends messages to a customer service advisor
 #### Relations with domain objects:
 1. 
-### 3. Customer service advisor
+### 3. Publisher
 #### Goals:
 1. 
 #### Relations with other users:
