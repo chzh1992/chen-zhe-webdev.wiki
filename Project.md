@@ -11,7 +11,7 @@ A book has a title, an author, an ISBN, a publisher, a genre, a page number, a f
 1. A book has zero or more reviews
 2. A book is linked to zero or more books (different editions of this book)
 ### 2. Review
-
+A review has a rating, a text content, a created time and an updated time.
 * #### Relations with other domain objects:
 1. An review is linked to a book
 ### 3. Event
@@ -21,29 +21,24 @@ A book has a title, an author, an ISBN, a publisher, a genre, a page number, a f
 ## Human Users
 ### 1. Reader
 #### Goals:
-1. Search for products
-2. View product details
-3. Add products to an order
-4. Place an order
-5. Cancel an order
-6. View orders
-7. Review a product
-8. Follow a seller
-9. Communicate with a customer service advisor
+1. Search for books
+2. View book details
+3. Create/update books
+4. Review books
+5. Follow an author/publisher
+6. 
 #### Relations with other users:
-1. A buyer follows a seller
-2. A buyer sends messages to a sale associate
+1. A reader follows zero or more authors
+2. A reader follows zero or more publishers
+3. A reader adds zero or more readers as friends
 #### Relations with domain objects:
-1. A buyer creates many orders
-2. A buyer writes/updates many reviews
-3. 
+1. A reader has zero or more reviews
+2. A reader 
 ### 2. Author
 #### Goals:
-1. CRUD products
-2. Fulfill an order
-3. Cancel an order
-4. Communicate with a customer service advisor
-5. Send advertisements to followers
+1. Create/update books
+2. Link books to him/herself
+3. 
 #### Relations with other users:
 1. A seller sends advertisements to a buyer who follows him
 2. A seller sends messages to a customer service advisor
