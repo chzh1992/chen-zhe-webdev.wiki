@@ -9,13 +9,12 @@ The website I'm going to build is an online book social network, through which p
 A book has a title, an author, an ISBN, a publisher, 
 * #### Relations with other domain objects:
 1. A book has many reviews
-2. A product is included in many orders
 ### 2. Review
 #### Relations with other domain objects:
-1. An order has many products
-### 3. Book list
+1. An review is linked to a book
+### 3. Book-list
 #### Relations with other domain objects:
-1. A review is linked to a product
+1. A book-list has one or more books
 
 ## Human Users
 ### 1. Reader
