@@ -16,7 +16,6 @@ A review has a rating, a text content, a created time and an updated time.
 ### 3. Event
 * #### Relations with other domain objects:
 1. An event is linked to zero or more books
-
 ## Human Users
 ### 1. Reader
 #### Goals:
