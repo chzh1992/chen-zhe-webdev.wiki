@@ -9,7 +9,6 @@ The website I'm going to build is an online book social network, through which p
 A book has a title, an author, an ISBN, a publisher, a genre, a page number, a format and a created time.
 * #### Relations with other domain objects:
 1. A book has zero or more reviews
-2. A book is linked to zero or more books (different editions of this book)
 ### 2. Review
 A review has a rating, a text content, a created time and an updated time.
 * #### Relations with other domain objects:
