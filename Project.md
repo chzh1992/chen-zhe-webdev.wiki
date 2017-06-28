@@ -6,15 +6,16 @@ The website I'm going to build is an online book social network, through which p
 
 ## Domain Objects
 ### 1. Book
-A book has a title, an author, an ISBN, a publisher, 
+A book has a title, an author, an ISBN, a publisher, a genre, a page number, and a format.
 * #### Relations with other domain objects:
-1. A book has many reviews
+1. A book has zero or more reviews
+2. A book is linked to zero or more books (different editions of this book)
 ### 2. Review
-#### Relations with other domain objects:
+* #### Relations with other domain objects:
 1. An review is linked to a book
-### 3. Book-list
-#### Relations with other domain objects:
-1. A book-list has one or more books
+### 3. Event
+* #### Relations with other domain objects:
+1. An event is linked to zero or more books
 
 ## Human Users
 ### 1. Reader
