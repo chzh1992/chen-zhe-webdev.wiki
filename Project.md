@@ -19,24 +19,27 @@ A review has a rating, a text content, a created time and an updated time.
 ## Human Users
 ### 1. Reader
 #### Goals:
-1. Search for books
-2. View book details
-3. Create/update books
-4. Review books
-5. Follow an author/publisher
-6. 
+Search for books
+View book details
+Create/update books
+Review books
+Follow an author/publisher
+
 #### Relations with other users:
-1. A reader follows zero or more authors
-2. A reader follows zero or more publishers
-3. A reader adds zero or more readers as friends
+1. A reader follows authors
+2. A reader follows publishers
+3. A reader adds readers as friends
 #### Relations with domain objects:
 1. A reader has zero or more reviews
 2. A reader has zero or more books in his/her reading list
 ### 2. Author
 #### Goals:
-1. Create/update books
-2. Link books to him/herself
-3. 
+Search for books
+View book details
+Create/update books
+Review books
+Link books to him/herself
+Post events
 #### Relations with other users:
 
 #### Relations with domain objects:
@@ -45,8 +48,11 @@ A review has a rating, a text content, a created time and an updated time.
 3. An author has zero or more events
 ### 3. Publisher
 #### Goals:
-1. 
+Search for books
+View book details
+Create/update books
 #### Relations with other users:
+
 #### Relations with domain objects:
 1. A publisher has one or more books
 3. A publisher has zero or more events
