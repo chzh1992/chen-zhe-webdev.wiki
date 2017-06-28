@@ -24,11 +24,11 @@ View book details
 Create/update books
 Review books
 Follow an author/publisher
-
+View posts from authors/publishers that the reader is following
 #### Relations with other users:
 1. A reader follows authors
 2. A reader follows publishers
-3. A reader adds readers as friends
+3. A reader follows readers
 #### Relations with domain objects:
 1. A reader has zero or more reviews
 2. A reader has zero or more books in his/her reading list
