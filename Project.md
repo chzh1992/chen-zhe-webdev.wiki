@@ -66,5 +66,6 @@ Be followed by authors
 1. A publisher has one or more books
 3. A publisher has zero or more events
 
+# API I'm interested in: Goodreads
 
 
