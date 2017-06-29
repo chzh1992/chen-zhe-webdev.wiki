@@ -21,7 +21,7 @@ An event has a poster, a text content and a created time and corresponding books
 1. An event is linked to zero or more books
 ## Human Users
 ### 1. Reader
-A reader has a username, a password, a photo, an introduction, a list of books s/he is currently reading, following users and followers. 
+A reader has a username, a password, a photo, an introduction, a list of books s/he is currently reading, following users, followers and posted events.
 #### Goals:
 Search for books
 View book details
@@ -30,7 +30,8 @@ Review books
 View users' profiles
 Follow users
 View posts/reviews from users that s/he is following
-add/remove books to/from his/her "Currently-reading" list
+Add/remove books to/from his/her "Currently-reading" list
+Post events
 #### Relations with other users:
 1. A reader follows authors
 2. A reader follows publishers
@@ -40,18 +41,22 @@ add/remove books to/from his/her "Currently-reading" list
 2. A reader has zero or more books in his/her "Currently-reading" list
 3. A reader has zero or more events
 ### 2. Author
-An author has a username, a password, a photo, an introduction, a reading list, following users, followers, books and posted events.
+An author has a username, a password, a photo, an introduction, a reading list, following users, followers, books authored by him/her and posted events.
 #### Goals:
-Search for books
-View book details
-Create/update books
-Review books
-Link books to him/herself
-Follow users
-Post events
+1. Search for books
+2. View book details
+3. Create/update books
+4. Review books
+5. Link books to him/herself
+6. View users' profiles
+7. Follow users
+8. View posts/reviews from users s/he is following
+9. View reviews on his/her books
+10. Post events
 #### Relations with other users:
-Be followed by readers
-Follow readers/publishers
+1. An author follows readers
+2. An author follows authors
+3. An author follows publishers
 #### Relations with domain objects:
 1. An author has one or more books
 2. An author has zero or more reviews
@@ -63,10 +68,15 @@ Search for books
 View book details
 Create/update books
 Link books to it
+View users' profiles
+Follow users
+View posts/reviews from users s/he is following
+View reviews on its books
 Post events
 #### Relations with other users:
-Be followed by readers
-Be followed by authors
+1. A publisher follows readers
+2. A publisher follows authors
+3. A publisher follows publishers
 #### Relations with domain objects:
 1. A publisher has one or more books
 3. A publisher has zero or more events
