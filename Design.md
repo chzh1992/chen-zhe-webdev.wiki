@@ -1,1 +1,1 @@
-![](https://github.com/chzh1992/chen-zhe-webdev/project2.jpg)
+[[https://github.com/chzh1992/chen-zhe-webdev/project2.jpg|alt=octocat]]
