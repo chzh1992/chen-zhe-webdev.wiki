@@ -13,6 +13,16 @@
 # User to Domain relationship:
 ## A user writes a review
 ## How to test:
+* Log in to your account
+* Find an interesting book
+* In the details page, click on the "review it" link
+* Write your review
+* Click on the "post" button
+* Your review would appear under the "Your review" header as well as the "Libri reviews" header 
 
 ## A user adds a book to his reading list
 ## How to test:
+* Log in to your account
+* Find an interesting book
+* In the details page, click on the "want to read" button
+* In your personal page, the book would appear under the "Want to read" header
