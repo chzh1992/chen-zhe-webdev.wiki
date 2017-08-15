@@ -43,10 +43,28 @@
 * Log in as an admin.
 * In the admin main page, click on the "User" button.
 * In the admin user page, click on the "create a new user" button under the header.
-* In the admin create user page, complete the form. Note that 
+* In the admin create user page, complete the form. 
+* Note that you can manipulate relationship with users/domain objects. You can edit following users, books that the user want to read, is reading or have read. And if the user is an author, you can also edit the works claimed by the user.
+* To edit relationships, click on the plus sign to add new relationship, and remove sign to delete relationship. 
+* As for the books in the bookshelf, you can move a book around by clicking on the book's corresponding drop down icon, and in the drop down menu, choose the which part of the bookshelf you want it to be in.
+* Once finished, click on the create button.
 
 ## ix. An admin lists all users
+* Log in as an admin.
+* In the admin main page, click on the "User" button.
+* In the admin user page, click on the "display all users" button under the header.
+* All the users will then be displayed under the search bar.
 
 ## x. An admin edits/updates a particular user
+* Log in as an admin.
+* In the admin main page, click on the "User" button.
+* In the admin user page, type the user's id in the search bar.
+* Click on the search button.
+* The user will then be displayed under the search bar.
+* Click on the user's id to navigate to the edit page.
+* In the edit page, edit the content of the form.
+* Once finished, click on the update button.
 
 ## xi. An admin removes a user
+* Navigate to the user's edit page.
+* Click on the delete button.
