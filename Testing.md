@@ -1,5 +1,6 @@
 ## i. A user related to another user
 * 
+
 ## ii. A user searches for list of domain objects that match a criteria
 
 ## iii. A user views details of a particular domain object listed in the search results
